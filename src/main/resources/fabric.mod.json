@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "autochat",
+	"version": "${version}",
+	"name": "autochat",
+	"description": "A client-side Fabric mod that sends a configured chat message or command on a timer.",
+	"authors": [
+		"emt"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/autochat/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.autochat.Autochat"
+		],
+		"client": [
+			"com.autochat.client.AutochatClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
